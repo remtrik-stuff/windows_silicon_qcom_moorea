@@ -1,8 +1,10 @@
-Copyright (c) 2023-2025 Project Aloha
+Copyright (c) 2017-2026 The DuoWoA authors
 
-Copyright (c) 2011-2024 Qualcomm Incorporated
+Copyright (c) 2024-2026 Rostislav Lastochkin
 
-Copyright (c) 2019-2024 Microsoft Corporation
+Copyright (c) 2011-2026 Qualcomm Incorporated
+
+Copyright (c) 2019-2026 Microsoft Corporation
 
 
 This repository contains binary files sourced from Qualcomm Snapdragon 8cx and 7c
@@ -19,9 +21,9 @@ The license terms for these products are provided below.
 ------------DuoWoA authors License Terms Begin Here-------------------
 MIT License
 
-Copyright (c) 2018-2024 WOA Project
-Copyright (c) 2018-2024 The LumiaWoA authors
-Copyright (c) 2018-2024 The DuoWoA authors
+Copyright (c) 2018-2026 WOA Project
+Copyright (c) 2018-2026 The LumiaWoA authors
+Copyright (c) 2018-2026 The DuoWoA authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
